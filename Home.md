@@ -22,12 +22,12 @@ start the wamp server then select the wamp server icon formed in the taskbar whe
 
 2)type in URL http://localhost/online_exam/CREATION.php then enter
 
-![OnlineExamination/Screenshot/Screenshot (33).png](OnlineExamination/Screenshot/Screenshot (33).png)
+![](https://github.com/melwinmpk/OnlineExamination/blob/master/Screenshot/Screenshot%20(33).png?raw=true)
 
-##TO SET/CHANGE THE PHPMYADMIN USERNAME AND PASSWORD
-`$host="localhost";
-	 $dbuser="root";
-	 $pass="root";
+
+`<?php
+	 $host="localhost";
+	 $dbuse="root";
 	 $dbname="online_exam";
 	 $conn=mysqli_connect($host,$dbuser,$pass,$dbname);
 		// echo "$conn";
