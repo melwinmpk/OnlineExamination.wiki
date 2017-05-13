@@ -25,6 +25,7 @@ start the wamp server then select the wamp server icon formed in the taskbar whe
 ![](https://github.com/melwinmpk/OnlineExamination/blob/master/Screenshot/Screenshot%20(33).png?raw=true)
 
 ##To change the admin username and password to the system's username and password
+
 `<?php
 	 $host="localhost";
 	 $dbuse="root";
